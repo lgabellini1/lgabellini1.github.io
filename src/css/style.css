@@ -1,8 +1,89 @@
-﻿@layer base {
+﻿@import "tailwindcss";
+@import "prismjs/themes/prism-tomorrow.min.css";
+
+@font-face {
+    font-family: "Lora Variable";
+    font-style: normal;
+    font-display: swap;
+    font-weight: 400;
+    src: url("/fonts/lora-latin-wght-normal.woff2") format("woff2-variations");
+}
+
+body {
+    font-family: "Lora Variable", sans-serif, "Jetbrains Mono", monospace;
+}
+
+/* General paragraph style */
+
+article p, ol, ul {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+article ol, ul {
+    margin-left: 2rem;
+}
+
+article li {
+    margin-top: 1rem;
+}
+
+article hr {
+    border-style: none;
+}
+
+/* Links */
+
+article a {
+    text-decoration-line:  underline;
+    text-decoration-style: dotted;
+    text-decoration-color: gray;
+
+    color: white;
+
+    padding-left: 2px;
+    padding-right: 2px;
+
+    transition: color 120ms ease, background-color 120ms ease;
+}
+
+article a:hover {
+    color: black;
+    background-color: white;
+    text-decoration: none;
+}
+
+@layer base {
+    /* href click animation inside the document */
+
+    :where(article .highlighted) {
+        animation: highlight 2.5s ease forwards;
+    }
+
+    :where(article .highlighted:hover) {
+        animation: none;
+        background-color: white;
+        transition: none;
+    }
+
+    :where(article :target:hover) {
+        background-color: white;
+    }
+
+    @keyframes highlight {
+        0%   { background-color: var(--color-zinc-700); }
+        60%  { background-color: var(--color-zinc-700); }
+        100% { background-color: transparent; }
+    }
+}
+
+/* Carousels */
+
+@layer base {
     .embla {
         max-width: 48rem;
         overflow-x: hidden;
-        
+
         --slide-height: 25rem;
         --slide-spacing: 1rem;
         --slide-size: 100%;
@@ -171,4 +252,15 @@
     .embla__dot--selected:after {
         opacity: 1;
     }
+}
+
+/* Others */
+
+article code {
+    font-family: var(--font-mono), monospace;
+}
+
+article b {
+    font-weight: bold;
+    color: var(--color-zinc-300);
 }
