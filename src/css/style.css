@@ -5,22 +5,32 @@
     font-family: "Lora Variable";
     font-style: normal;
     font-display: swap;
-    font-weight: 400;
+    font-weight: 400 700;
     src: url("/fonts/lora-latin-wght-normal.woff2") format("woff2-variations");
 }
 
+@font-face {
+    font-family: "Lora Variable";
+    font-style: italic;
+    font-display: swap;
+    font-weight: 400 700;
+    src: url("/fonts/lora-latin-wght-italic.woff2") format("woff2-variations");
+}
+
 body {
-    font-family: "Lora Variable", sans-serif, "Jetbrains Mono", monospace;
+    font-family: "Lora Variable", Georgia, serif, "Jetbrains Mono", monospace;
+    font-weight: 500;
+    -webkit-font-smoothing: antialiased;
 }
 
 /* General paragraph style */
 
-article p, ol, ul {
+article :is(p, ol, ul) {
     margin-top: 1rem;
     margin-bottom: 1rem;
 }
 
-article ol, ul {
+article :is(ol, ul) {
     margin-left: 2rem;
 }
 
@@ -34,12 +44,13 @@ article hr {
 
 /* Links */
 
-article a {
-    text-decoration-line:  underline;
+article a, section a, header li > a {
+    text-decoration-line: underline;
     text-decoration-style: dotted;
-    text-decoration-color: gray;
+    text-decoration-color: var(--color-zinc-500);
+    text-underline-offset: 0.25em;
 
-    color: white;
+    color: var(--color-zinc-100);
 
     padding-left: 2px;
     padding-right: 2px;
@@ -47,10 +58,17 @@ article a {
     transition: color 120ms ease, background-color 120ms ease;
 }
 
-article a:hover {
+header li > a {
+    padding: 0.125rem 0.375rem;
+}
+
+article a:is(:hover, :focus-visible), 
+section a:is(:hover, :focus-visible),
+header li > a:is(:hover, :focus-visible) {
     color: black;
     background-color: white;
     text-decoration: none;
+    outline: none;
 }
 
 @layer base {

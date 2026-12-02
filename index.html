@@ -10,216 +10,193 @@
   <script type="module" src="src/js/fonts.js" defer></script>
 </head>
 <body>
-  <div class="bg-zinc-900 text-zinc-400 flex flex-col">
-  <header class="px-8 py-12 text-center">
-    <div class="">
-      <h1 class="text-5xl font-bold text-white tracking-tight font-mono">
-        Luca Gabellini
-      </h1>
-      <div class="text-sm font-mono uppercase tracking-[0.3em] text-zinc-500 mt-3">
-        Software developer | Portfolio
-      </div>
-    </div>
-  </header>
-  <main class="flex flex-col items-center">
-    <div class="self-center">
-      <h2 class="text-4xl font-semibold text-white tracking-tight">
-        Projects
-      </h2>
-      <div class="w-16 h-0.5 bg-zinc-600 mt-3 mx-auto"></div>
-    </div>
-    <ul class="list-none"> <!-- Years -->
-      <li class="p-8">
-        <h3 class="font-mono text-4xl text-zinc-700 tracking-widest 
-      border-b border-zinc-800 pb-2 mb-4">
-          2026
-        </h3>
-        <ul class="list-none p-4"> <!-- Projects -->
-          <li class="p-5 rounded-lg transition-colors duration-200 hover:bg-zinc-800/40 relative
-        md:flex md:flex-row md:gap-6 mb-8 opacity-30">
-            <div class="absolute inset-0 -z-10 rounded md:relative md:z-auto md:max-w-1/5 md:w-full md:h-auto md:overflow-hidden 
-          flex items-center justify-center
-          bg-[repeating-linear-gradient(45deg,rgba(255,255,255,0.03)_0px,rgba(255,255,255,0.03)_10px,transparent_10px,transparent_20px)]" >
-            <span class="text-xs font-mono uppercase tracking-[0.2em] text-zinc-500 invisible md:visible">
-              Work in progress
-            </span>
-            </div>
-            <div class="flex flex-col w-full gap-4 md:max-w-1/2">
-              <div>
-                <div class="flex flex-row items-center justify-between">
-                  <h4 class="text-zinc-200 text-2xl font-extrabold tracking-tighter">
-                    Cel shading
-                  </h4>
-                  <a href="" target="_blank" rel="noopener noreferrer" class="invisible inline-flex items-center">
-                    <img src="icons/github-mark-white.svg" alt="Cel shading: GitHub page"
-                         class="h-[25px] w-[25px] md:h-[30px] md:w-[30px] opacity-20 transition-opacity hover:opacity-100 ease-out duration-200">
-                  </a>
-                </div>
-              </div>
-              <div class="flex flex-col gap-1">
-                <p>
-                  Extending the Unreal Engine 5 source code with a custom shading model, emulating
-                  the cel shading effect seen in <i>"The Legend of Zelda: Breath of the Wild"</i> (2017).
-                </p>
-                <span class="hidden text-sm text-zinc-500 transition-colors duration-200 mt-4 md:mt-0">
-                <a href=""
-                   aria-label="Read article: procedural grass rendering"
-                   class="inline-flex items-center group/grass-article hover:text-white">
-                  Read more
-                  <span class="material-symbols-outlined transition-transform duration-200 
-                  group-hover/grass-article:translate-x-1">
-                    arrow_right_alt
-                  </span>  
-                </a>
-              </span>
-              </div>
-            </div>
-          </li>
-          <li class="p-5 rounded-lg transition-colors duration-200 hover:bg-zinc-800/40 relative
-        md:flex md:flex-row md:gap-6">
-            <div class="absolute inset-0 -z-10 rounded md:relative md:z-auto md:max-w-1/5 md:w-full md:h-auto md:overflow-hidden">
-              <img src="src/assets/previews/grass-preview.png" alt="Procedural grass rendering: preview image"
-                   class="w-full h-full md:h-auto object-cover 
-                 opacity-50 md:opacity-100 md:shadow-md md:transition-transform md:duration-200">
-              <div class="absolute inset-0 bg-zinc-900/80 md:hidden"></div>
-              <div class="absolute inset-0 hidden md:block"
-                   style="background: linear-gradient(135deg, transparent 90%, rgba(24,24,27,0.85) 90%);">
-              </div>
-            </div>
-            <div class="flex flex-col w-full gap-6 md:max-w-1/2">
-              <div>
-                <div class="flex flex-row items-center justify-between">
-                  <h4 class="text-zinc-200 text-2xl font-extrabold tracking-tighter">
-                    Procedural grass rendering
-                  </h4>
-                  <a href="https://github.com/lgabellini1/UE5-Custom-Grass-Plugin"
-                     target="_blank" rel="noopener noreferrer" class="inline-flex items-center">
-                    <img src="icons/github-mark-white.svg" alt="Procedural grass rendering: GitHub page"
-                         class="h-[25px] w-[25px] md:h-[30px] md:w-[30px] opacity-20 transition-opacity hover:opacity-100 ease-out duration-200">
-                  </a>
-                </div>
-                <div class="flex flex-wrap gap-2 text-xs max-w-5/6 font-mono tracking-wider text-zinc-500 mt-0.5">
-                  <span>graphics programming</span>
-                  <span class="text-zinc-700">·</span>
-                  <span>multithreading</span>
-                  <span class="text-zinc-700">·</span>
-                  <span>compute shaders</span>
-                  <span class="text-zinc-700">·</span>
-                  <span>C++</span>
-                  <span class="text-zinc-700">·</span>
-                  <span>HLSL</span>
-                </div>
-              </div>
-              <div class="flex flex-col gap-1">
-                <p>
-                  A plugin for custom, procedural grass rendering and generation in Unreal Engine 5.
-                </p>
-                <span class="text-sm text-zinc-500 transition-colors duration-200 mt-4 md:mt-0">
-                <a href="/src/articles/custom-grass-ue5/index.html"
-                   aria-label="Read article: procedural grass rendering"
-                   class="inline-flex items-center group/grass-article hover:text-white">
-                  Read more
-                  <span class="material-symbols-outlined transition-transform duration-200 
-                  group-hover/grass-article:translate-x-1">
-                    arrow_right_alt
-                  </span>  
-                </a>
-              </span>
-              </div>
-            </div>
-          </li>
-        </ul>
-      </li>
-      <li class="p-8">
-        <h3 class="font-mono text-4xl text-zinc-700 tracking-widest 
-      border-b border-zinc-800 pb-2 mb-4">
-          2025
-        </h3>
-        <ul class="list-none p-3"> <!-- Projects -->
-          <li class="p-5 rounded-lg transition-colors duration-200 hover:bg-zinc-800/40 relative
-        md:flex md:flex-row md:gap-6">
-            <div class="absolute inset-0 -z-10 rounded md:relative md:z-auto md:max-w-1/5 md:w-full md:h-auto md:overflow-hidden">
-              <img src="src/assets/previews/ds-terrain-scan-preview.png" alt="Terrain scan: preview image"
-                   class="w-full h-full md:h-auto object-cover 
-                 opacity-90 md:opacity-100 rounded-lg md:rounded-none md:shadow-md md:transition-transform md:duration-200">
-              <div class="absolute inset-0 bg-zinc-900/80 md:hidden"></div>
-              <div class="absolute inset-0 hidden md:block"
-                   style="background: linear-gradient(135deg, transparent 90%, rgba(24,24,27,0.85) 90%);">
-              </div>
-            </div>
-            <div class="flex flex-col w-full gap-6 md:max-w-1/2">
-              <div>
-                <div class="flex flex-row items-center justify-between">
-                  <h4 class="text-zinc-200 text-2xl font-extrabold tracking-tighter">
-                    Terrain scanner
-                  </h4>
-                  <a href="https://github.com/lgabellini1/UE5-Death-Stranding-Terrain-Scan"
-                     target="_blank" rel="noopener noreferrer" class="inline-flex items-center">
-                    <img src="icons/github-mark-white.svg" alt="Terrain scanner: GitHub page"
-                         class="h-[25px] w-[25px] md:h-[30px] md:w-[30px] opacity-60 md:opacity-20 transition-opacity hover:opacity-100 ease-out duration-200">
-                  </a>
-                </div>
-                <div class="flex flex-wrap gap-2 text-xs max-w-5/6 font-mono tracking-wider 
-              text-zinc-400 md:text-zinc-500 mt-0.5">
-                  <span>gameplay programming</span>
-                  <span class="text-zinc-700">·</span>
-                  <span>shader programming</span>
-                  <span class="text-zinc-700 hidden md:inline">·</span>
-                  <span>VFX</span>
-                  <span class="text-zinc-700">·</span>
-                  <span>C++</span>
-                </div>
-              </div>
-              <div class="flex flex-col gap-1">
-                <p>
-                  A gameplay implementation of the terrain scan mechanic from the game
-                  <i class="text-zinc-300">"Death Stranding"</i> (2019) in Unreal Engine 5.
-                </p>
-                <span class="text-sm text-zinc-500 transition-colors duration-200 mt-4 md:mt-0">
-                <a href="/src/articles/terrain-scanner-ue5/index.html"
-                   aria-label="Read article: Terrain scanner"
-                   class="inline-flex items-center group/scanner-article hover:text-white">
-                  Read more
-                  <span class="material-symbols-outlined transition-transform duration-200 
-                  group-hover/scanner-article:translate-x-1">
-                    arrow_right_alt
-                  </span>  
-                </a>
-              </span>
-              </div>
-            </div>
-          </li>
-        </ul>
-      </li>
-    </ul>
-  </main>
-  <footer class="border-t border-zinc-800 bg-[#18181b] py-6 px-6 mt-20 flex flex-col text-sm">
-    <div class="md:self-end flex flex-col gap-4 ml-2 md:mr-10">
-    <span class="text-zinc-500 font-mono uppercase tracking-[0.2em] text-xs">
-    Contact
-    </span>
-      <div class="flex flex-col gap-3 tracking-tight text-zinc-300 md:text-zinc-300/70">
-        <a href="mailto:lgabellini1@gmail.com" class="transition-colors duration-200 hover:text-zinc-300">
-          lgabellini1@gmail.com
-        </a>
-        <a href="tel:+393453597147" class="transition-colors duration-200 hover:text-zinc-300">
-          +39 345 359 7147
-        </a>
-        <div class="flex items-center gap-6 mt-1">
-          <a href="https://github.com/lgabellini1/"
-             target="_blank" rel="noopener noreferrer"
-             class="inline-flex items-center opacity-100 md:opacity-50 md:hover:opacity-100 transition-opacity duration-200">
-            <img src="icons/github-mark-white.svg" alt="GitHub page" class="h-6 w-6">
+<div class="bg-zinc-900 text-zinc-300 flex flex-col min-h-screen">
+  <header class="sticky top-0 z-50 border-b border-zinc-800 
+    bg-zinc-800/60 backdrop-blur-md transition-all">
+    <nav class="flex flex-row items-center-safe gap-6 p-4 mx-4">
+      <span class="tracking-wider text-sm text-zinc-400">Contact:</span>
+      <ul class="hidden items-center gap-6 text-sm md:flex">
+        <li>
+          <a href="mailto:lgabellini1@gmail.com">
+            lgabellini1@gmail.com
           </a>
-          <a href="https://www.linkedin.com/in/luca-gabellini-137bb2299/"
-             target="_blank" rel="noopener noreferrer"
-             class="inline-flex items-center opacity-100 md:opacity-50 md:hover:opacity-100 transition-opacity duration-200">
-            <img src="icons/linkedin-app-white-icon.svg" alt="LinkedIn page" class="h-6 w-6">
+        </li>
+        <li>
+          <a href="tel:+393453597147">
+            +39 345 359 7147
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/lgabellini1/" class="group inline-flex items-center gap-1.5"
+             target="_blank" rel="noopener noreferrer">
+            <span>GitHub</span>
+            <img src="icons/github-mark-white.svg" alt="GitHub page"
+                 class="h-6 w-6 opacity-80 transition duration-120 group-hover:opacity-100 group-hover:brightness-15">
+          </a>
+        </li>
+        <li>
+          <a href="https://www.linkedin.com/in/luca-gabellini-137bb2299/" class="group inline-flex items-center gap-1.5"
+             target="_blank" rel="noopener noreferrer">
+            <span>LinkedIn</span>
+            <img src="icons/linkedin-app-white-icon.svg" alt="LinkedIn page" 
+                 class="h-6 w-6 opacity-80 transition duration-200 group-hover:opacity-100 group-hover:brightness-15">
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+  <main class="flex flex-col items-center flex-1 p-4 mt-12">
+    <div class="grid grid-flow-row grid-cols-2 gap-28">
+      <section class="col-span-2 place-self-center-safe flex-col">
+        <div class="flex flex-row items-end-safe justify-between mb-1.5">
+          <div class="flex flex-row gap-3">
+            <h2 class="text-3xl font-semibold tracking-tight text-zinc-50 self-end-safe ml-1">
+              Entity component system
+            </h2>
+            <div class="flex flex-row gap-1.5 mb-1 items-center-safe">
+              <img src="icons/ue_logo_white.svg" alt="Unreal Engine Logo" class="h-11 w-11" />
+              <img src="icons/cpp_logo.svg" alt="C++ Logo" class="h-10.5 w-10.5" />
+            </div>
+          </div>
+          <div class="flex flex-col text-md text-zinc-400 items-end-safe mr-2">
+            <span class="text-sm">2026</span>
+            <span>plugin</span>
+          </div>
+        </div>
+        <hr class="self-stretch w-full h-px border-0 bg-zinc-600"/>
+        <div class="italic text-zinc-400 mt-1 ml-1">
+          <span>gameplay programming</span>
+          <span class="text-zinc-600"> ; </span>
+          <span>data-oriented design</span>
+          <span class="text-zinc-600"> ; </span>
+          <span>software architecture</span>
+        </div>
+        <p class="text-justify hyphens-auto text-pretty text-base leading-relaxed mt-4 max-w-[65ch] ml-1 mr-2">
+          An entity-component-system (ECS) is a software architectural pattern based on the core principles of 
+          data-oriented design, such as cache locality, composition over inheritance, etc...
+          It opposes the traditional, object-oriented pattern of deep inheritance trees and heavy usage of pointers, by 
+          replacing it with a dependency-light architecture of <i>entities</i>, representing live objects, each associated
+          with a set of plain data structs, called <i>components</i>. Users can then represent behaviour in the program
+          by defining <i>systems</i>, which iterate swiftly through all the relevant components set tightly 
+          packed in memory.<br>  
+          This plugin is minimal implementation of an ECS for Unreal Engine 5, including support for bridging with
+          the existing, Actor-based gameplay programming architecture. For looking at practical examples of usage 
+          of this library for programming a gameplay system, check <a href="https://github.com/lgabellini1/UE5-MonHun-ECS"
+          target="_blank" rel="noopener noreferrer">this repository</a>.
+        </p>
+        <div class="justify-self-center-safe flex flex-row justify-around mt-6">
+          <a href="https://github.com/lgabellini1/UE5-EntityComponentSystem-Plugin" 
+             target="_blank" rel="noopener noreferrer">
+            Go to GitHub page
           </a>
         </div>
-      </div>
+      </section>
+      <section class="flex flex-col">
+        <div class="flex flex-row items-end-safe justify-between mb-1">
+          <div class="flex flex-row gap-3">
+            <h2 class="text-xl font-semibold tracking-tight text-zinc-200 self-end-safe ml-1">
+              Procedural grass rendering
+            </h2>
+            <div class="flex flex-row gap-1.5 mb-1 items-center-safe">
+              <img src="icons/ue_logo_white.svg" alt="Unreal Engine Logo" class="h-9 w-9" />
+              <img src="icons/cpp_logo.svg" alt="C++ Logo" class="h-8.5 w-8.5" />
+            </div>
+          </div>
+          <div class="flex flex-col text-sm text-zinc-400 items-end-safe mr-2">
+            <span class="text-xs">2026</span>
+            <span>demo</span>
+          </div>
+        </div>
+        <hr class="self-stretch w-full h-px border-0 bg-zinc-700 mb-4"/>
+        <div class="italic text-sm text-zinc-400 mt-1 ml-1">
+          <span>graphics programming</span>
+          <span class="text-zinc-600"> ; </span>
+          <span>GPU compute</span>
+          <span class="text-zinc-600"> ; </span>
+          <span>vegetation rendering</span>
+        </div>
+        <div class="relative w-full aspect-[2/1] overflow-hidden my-4">
+          <img src="/src/assets/previews/grass-preview.png"
+               alt="Procedural grass rendering preview"
+               loading="lazy"
+               class="absolute inset-0 size-full object-cover" />
+        </div>
+        <p class="text-justify hyphens-auto text-pretty text-sm ml-1 mr-2 max-w-[65ch] max-h-34 overflow-hidden
+              [mask-image:linear-gradient(to_bottom,black_40%,transparent)]
+              [-webkit-mask-image:linear-gradient(to_bottom,black_40%,transparent)]">
+          A fully custom, GPU-driven procedural grass system for UE5, built from scratch using Unreal's Render 
+          Dependency Graph (RDG) to stage a fully programmable compute-vertex-pixel shader pipeline.
+          It is able to generate and render millions of grass blades each frame using an indirect, multi-LOD, 
+          instanced draw system.<br> 
+          Grass blade geometry is based on a Bézier-curve shape, which allows programming 
+          animations directly inside the vertex shader. Supports full customization of the final grass field through 
+          parameters, including grass size and shape, material and growth and distribution of the clumps, 
+          calculated using an altered Voronoi algorithm.
+        </p>
+        <div class="flex flex-row justify-around mt-3 text-sm">
+          <a href="https://github.com/lgabellini1/UE5-Custom-Grass-Plugin"
+             target="_blank" rel="noopener noreferrer">
+            Go to GitHub page
+          </a>
+          <a href="/src/articles/custom-grass-ue5/index.html">
+            Read more
+          </a>
+        </div>
+      </section>
+      <section class="flex flex-col">
+        <div class="flex flex-row items-end-safe justify-between mb-1">
+          <div class="flex flex-row gap-3">
+            <h2 class="text-xl font-semibold tracking-tight text-zinc-200 self-end-safe ml-1">
+              Terrain scanner
+            </h2>
+            <div class="flex flex-row gap-1.5 mb-1 items-center-safe">
+              <img src="icons/ue_logo_white.svg" alt="Unreal Engine Logo" class="h-9 w-9" />
+            </div>
+          </div>
+          <div class="flex flex-col text-sm text-zinc-400 items-end-safe mr-2">
+            <span class="text-xs">2025</span>
+            <span>demo</span>
+          </div>
+        </div>
+        <hr class="self-stretch w-full h-px border-0 bg-zinc-700 mb-4"/>
+        <div class="italic text-sm text-zinc-400 mt-1 ml-1">
+          <span>gameplay/shader programming</span>
+          <span class="text-zinc-600"> ; </span>
+          <span>visual effects (VFX)</span>
+          <span class="text-zinc-600"> ; </span>
+          <span>GPU particles</span>
+        </div>
+        <div class="relative w-full aspect-[2/1] overflow-hidden my-4">
+          <img src="/src/assets/previews/terrain-scanner-preview.png"
+               alt="Terrain scanner preview"
+               loading="lazy"
+               class="absolute inset-0 size-full object-cover" />
+        </div>
+        <p class="text-justify hyphens-auto text-pretty text-sm ml-1 mr-2 max-w-[65ch] max-h-34 overflow-hidden
+              [mask-image:linear-gradient(to_bottom,black_40%,transparent)]
+              [-webkit-mask-image:linear-gradient(to_bottom,black_40%,transparent)]">          
+          A reconstruction of the "terrain scan" mechanic and graphical effect from the game "Death Stranding", 
+          usable as a player action on a third-person character, implemented as a post-process effect driven by 
+          game code and based on a modified Sobel edge filter, producing scan lines that can outline any surface.<br>
+          Built a GPU particle system using Unreal's Niagara tool to handle real-time spawning and animation of 
+          hundreds of icons for terrain type detection. These icons hover on the terrain for the duration of the effect, 
+          following the terrain shape accurately by reading depth and normal data. Also implements a footprint system 
+          for the TP character based on decals. These footprints interact with the scan system, highlighting 
+          when they sit within the scan's cone of effect.
+        </p>
+        <div class="flex flex-row justify-around mt-3 text-sm">
+          <a href="https://github.com/lgabellini1/UE5-Death-Stranding-Terrain-Scan"
+             target="_blank" rel="noopener noreferrer">
+            Go to GitHub page
+          </a>
+          <a href="/src/articles/terrain-scanner-ue5/index.html">
+            Read more
+          </a>
+        </div>
+      </section>
     </div>
-  </footer>
+  </main>
+  <footer class="border-t border-zinc-800 p-6 mt-16"></footer>
 </div>
 </body>
 </html>
