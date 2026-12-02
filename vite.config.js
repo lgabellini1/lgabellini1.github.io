@@ -12,7 +12,7 @@ export default defineConfig({
               custom_grass_ue5: resolve(import.meta.dirname,
                   'src/articles/custom-grass-ue5/index.html'),
           }
-      }  
+      }
     },
     plugins: [
         tailwindcss(),
